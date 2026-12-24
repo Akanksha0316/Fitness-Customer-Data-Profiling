@@ -1,67 +1,95 @@
-# Fitness Customer Data Profiling and EDA
+# Fitness Customer Data Profiling and Exploratory Data Analysis
 
 ## Project Overview
-This project performs customer data profiling and exploratory data analysis for a fitness business consisting of gyms and yoga studios.
+This project focuses on customer data profiling, data cleaning, exploratory data analysis (EDA), and customer segmentation for a fitness business consisting of gyms and yoga studios.
 
-The objective is to understand customer demographics, membership preferences, visit frequency, purchase behavior and annual spending patterns.
+The objective is to understand customer demographics, membership preferences, visit frequency, purchasing behaviour, and annual spending patterns using Python.
 
-**Dataset Disclaimer:** The dataset used in this project is synthetic and created for educational and analytical practice. It does not contain actual customer records.
+**Note:** The dataset used in this project is synthetic and created for learning and demonstration purposes. It does not contain actual customer records from a fitness company.
 
-## Project Objectives
-- Inspect and understand customer data.
-- Clean missing, invalid and duplicate values.
+## Objectives
+- Understand and inspect customer data.
+- Identify missing values, duplicate records, and invalid entries.
+- Clean and preprocess the dataset using Pandas.
 - Perform exploratory data analysis.
-- Analyze customer demographics and membership preferences.
-- Study spending and purchase frequency.
+- Visualize customer demographics and spending patterns.
 - Create initial customer segments.
-- Perform statistical hypothesis testing.
-- Present findings through charts and a final report.
+- Perform a statistical comparison of membership groups.
 
-## Dataset
-- 12,000 customer records.
-- 12 original features.
-- Raw and cleaned CSV files.
-
-## Tools and Technologies
+## Technologies Used
 - Python
-- Google Colab
 - Pandas
 - NumPy
 - Matplotlib
 - SciPy
+- Jupyter Notebook
+
+## Project Structure
+- `fitness_customer_profiling_eda.ipynb` – Complete data profiling, cleaning, analysis, and segmentation.
+- `fitness_customers_raw.csv` – Original synthetic dataset.
+- `fitness_customers_cleaned.csv` – Cleaned customer dataset.
+- `Charts/` – EDA visualizations.
+- `Reports/` – Final project report.
+- `requirements.txt` – Required Python libraries.
+
+## Dataset Information
+- 12,000 customer records
+- 12 original customer attributes
+- Customer demographics
+- Membership information
+- Preferred fitness activities
+- Visit and purchase frequency
+- Annual customer spending
 
 ## Data Cleaning
-- Missing-value treatment.
-- Duplicate ID checking.
-- Standardization of categorical values.
-- Invalid-value handling.
-- Numeric and categorical imputation.
-- Customer segmentation.
+The following preprocessing steps were performed:
+- Handled missing values.
+- Removed duplicate customer IDs.
+- Standardized categorical values and whitespace.
+- Identified and handled invalid age, spending, and visit values.
+- Applied median and mode imputation where appropriate.
+- Created additional customer segmentation columns.
 
 ## Exploratory Data Analysis
-- Age distribution.
-- Membership distribution.
-- Annual spending distribution.
-- Spending by membership type.
-- Mean spending by city.
-- Purchase-frequency segmentation.
+The analysis includes:
+- Customer age distribution
+- Membership type distribution
+- Annual spending distribution
+- Average spending by membership type
+- Average spending by city
+- Purchase frequency segmentation
 
 ## Statistical Analysis
-A Welch independent two-sample t-test was used to compare annual spending between Premium and Basic membership customers. The observed difference was statistically significant in this synthetic dataset (p < 0.001).
+A Welch's independent two-sample t-test was used to compare annual spending between Premium and Basic membership groups.
 
-## Repository Structure
-- `fitness_customer_profiling_eda.ipynb` – Analysis notebook.
-- `fitness_customers_raw.csv` – Raw dataset.
-- `fitness_customers_cleaned.csv` – Cleaned dataset.
-- `Charts/` – Visualizations.
-- `Reports/` – Final PDF report.
+The result is reported as p < 0.001 for this synthetic dataset. This demonstrates the statistical testing process and should not be interpreted as evidence about actual fitness customers or as a causal conclusion.
 
-## How to Run
-1. Download or clone this repository.
-2. Open the notebook in Google Colab or Jupyter Notebook.
-3. Make the raw CSV available in the notebook's working directory.
-4. Install the required libraries using `requirements.txt`.
-5. Run the notebook cells in order.
+## Customer Segmentation
+Customers were grouped based on:
+- Annual spending levels: Low, Mid, High, and Top.
+- Annual purchase frequency: Occasional, Regular, Frequent, and Very Frequent.
 
-## Limitations
-The dataset is synthetic. The analysis is intended for demonstration and learning purposes, not for drawing conclusions about real fitness customers.
+## How to Run the Project
+1. Clone or download this repository.
+2. Install the required libraries:
+
+   `pip install -r requirements.txt`
+
+3. Open the Jupyter Notebook:
+
+   `fitness_customer_profiling_eda.ipynb`
+
+4. Run the notebook cells in sequence.
+
+## Key Learning Outcomes
+- Data profiling and preprocessing
+- Handling missing and invalid data
+- Exploratory data analysis
+- Data visualization
+- Statistical hypothesis testing
+- Customer segmentation
+
+## Author
+**Akanksha Yadav**
+
+GitHub: [Akanksha0316](https://github.com/Akanksha0316)
